@@ -17,5 +17,8 @@
   "volta": {
     "node": "24.11.1",
     "yarn": "4.11.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
   }
 }
