@@ -16,3 +16,5 @@ Playwrightを用いてWindows環境でSafariをエミュレートする <https:/
 yarn browser:mobile-safari
 ```
 
+とりあえずPlaywrightを動かしてみたい #Playwright - Qiita <https://qiita.com/bonny_d/items/d6b6df0465bb2fc1e562>
+
